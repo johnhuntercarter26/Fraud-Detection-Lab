@@ -1,0 +1,6 @@
+Model,Fraud Cases Caught,Fraud Cases Missed,False Fraud Alerts,Accuracy
+Logistic Regression,1,4,85,0.64
+Random Forest,0,5,0,0.98
+Random Forest Threshold 0.10,0,5,14,0.92
+Random Forest Threshold 0.03,0,5,53,0.77
+Scaled Logistic Regression,1,4,85,0.64
